@@ -1,0 +1,48 @@
+<!--<resources>-->
+<!--    <string name="app_name">PuneMetro</string>-->
+<!--</resources>-->
+
+<resources>
+    <string name="app_name">PuneMetro</string>
+
+    <!-- Add Locations Array -->
+    <string-array name="locations">
+        <item>Vanaz</item>
+        <item>Anand Nagar</item>
+        <item>Ideal Colony</item>
+        <item>Nal Stop</item>
+        <item>Garware College</item>
+        <item>Deccan Gymkhana</item>
+        <item>Sambhaji Park</item>
+        <item>PMC</item>
+        <item>Civil Court</item>
+        <item>Mangalwar Peth</item>
+        <item>Pune Railway Station</item>
+        <item>Ruby Hall</item>
+        <item>Bund Garden</item>
+        <item>Yerawada</item>
+        <item>Kalyani Nagar</item>
+        <item>Ramwadi</item>
+        <item>PCMC</item>
+        <item>Sant Tukaram Nagar</item>
+        <item>Bhosari</item>
+        <item>Kasarwadi</item>
+        <item>Phugewadi</item>
+        <item>Dapodi</item>
+        <item>Bopodi</item>
+        <item>Shivaji Nagar</item>
+        <item>Budhwar Peth</item>
+        <item>Mandai</item>
+        <item>Swargate</item>
+
+    </string-array>
+
+    <!-- Add Tickets Array -->
+    <string-array name="tickets">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+</resources>

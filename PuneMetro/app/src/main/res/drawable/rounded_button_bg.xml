@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <solid android:color="@color/lavender_dark" />
+        </shape>
+    </item>
+    <item android:right="4dp" android:top="4dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="16dp" />
+            <solid android:color="@color/lavender_button" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001527921679",
+    "project_id": "punemetro-c9cb6",
+    "storage_bucket": "punemetro-c9cb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001527921679:android:7187311aa3055ab17a277a",
+        "android_client_info": {
+          "package_name": "com.example.punemetro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBquGbgBqWGdkv6dPQ1eBjPn0E6eFc2MMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
